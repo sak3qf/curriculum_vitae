@@ -42,6 +42,10 @@ AI policy and ethics, AI governance, data analytics, healthcare informatics, bio
 *Evaluating Bio-Inspired Modular Architectures and Homeostatic Regulation in Robust Embodied AI using a MuJoCo PPO RL Simulation*  
 Doctoral advisor: Dr. Joseph Castro
 
+![Goal arrivals by terrain group and success rates for centralized, conventional modular-segmented, hierarchical, specialist, modular-flat, and other controllers](praxis-controller-performance-overview.png)
+
+*Figure 43. Across 92 navigation and transfer layouts, the controllers reached the goal in 84 of 59,839 evaluation episodes. Each success rate uses that controller group’s own episode count. Terrain coverage and evaluation protocols varied across groups.*
+
 ![AT23 terrain in MuJoCo alongside the recorded trajectory of a centralized CNN policy](mujoco-at23-terrain-and-trajectory.png)
 
 *On AT23, the policy traveled 22.55 m and finished 3.93 m from the goal.*
