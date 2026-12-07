@@ -46,7 +46,11 @@ Doctoral advisor: Dr. Joseph Castro
 
 *On AT23, the policy traveled 22.55 m and finished 3.93 m from the goal.*
 
-[Watch the fire-crossing evaluation (41 seconds, MP4)](mujoco-fire-crossing.mp4) · The video shows two runs of the same hierarchical policy, each with a tracking view and a top-down trajectory. One run finished 2.01 m short of the goal. The other reached it in 8.05 seconds.
+**Fire-crossing evaluation (41 seconds).** The video shows two runs of the same hierarchical policy, each with a tracking view and a top-down trajectory. One run finished 2.01 m short of the goal. The other reached it in 8.05 seconds.
+
+https://github.com/user-attachments/assets/606f1b1b-27bc-44f5-a869-08b1e44a636f
+
+[Download the MP4](https://github.com/sak3qf/curriculum_vitae/raw/refs/heads/main/mujoco-fire-crossing.mp4)
 
 ### 2024 | Multimodal Emotion Analysis for Nuanced INterpretation & Grading (MEANING) of Media
 
