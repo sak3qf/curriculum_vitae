@@ -46,11 +46,18 @@ Doctoral advisor: Dr. Joseph Castro
 
 *On AT23, the policy traveled 22.55 m and finished 3.93 m from the goal.*
 
-**Fire-crossing evaluation (41 seconds).** The video shows two runs of the same hierarchical policy, each with a tracking view and a top-down trajectory. One run finished 2.01 m short of the goal. The other reached it in 8.05 seconds.
+**Goal-directed walking in MuJoCo.** In this flat-floor replay, a sampled walking policy travels 14.41 m and reaches the goal in 27.85 seconds of simulated time. The panel on the right traces the quadruped’s path.
 
-https://github.com/user-attachments/assets/606f1b1b-27bc-44f5-a869-08b1e44a636f
+https://github.com/user-attachments/assets/1062d782-5c68-4823-8804-97f56dd44cae
 
-[Download the MP4](https://github.com/sak3qf/curriculum_vitae/raw/refs/heads/main/mujoco-fire-crossing.mp4)
+**Hierarchical navigation through staggered obstacles (T042).** The hierarchical modular-segmented CNN reached the goal in 7 of 20 evaluation episodes for training seed 720101. The map shows all seven arrivals in blue and one unsuccessful run as a dashed rust line.
+
+<img width="620" alt="T042 staggered obstacles: seven blue paths reach the goal and a dashed rust path shows one unsuccessful run." src="https://github.com/user-attachments/assets/1ce45bdc-5011-43a9-9fd6-42f7baa18997" />
+
+**Related evaluations on YouTube**
+
+- [T042 · Staggered obstacles](https://youtu.be/jIHdHmbqku8)
+- [T043 · Fire crossing](https://youtu.be/NfRUvbSiIJI)
 
 ### 2024 | Multimodal Emotion Analysis for Nuanced INterpretation & Grading (MEANING) of Media
 
