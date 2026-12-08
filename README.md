@@ -44,7 +44,7 @@ Doctoral advisor: Dr. Joseph Castro
 
 ![Goal arrivals by terrain group and success rates for centralized, conventional modular-segmented, hierarchical, specialist, modular-flat, and other controllers](praxis-controller-performance-overview.png)
 
-*Figure 43. Across 92 navigation and transfer layouts, the controllers reached the goal in 84 of 59,839 evaluation episodes. Each success rate uses that controller group’s own episode count. Terrain coverage and evaluation protocols varied across groups.*
+*Figure 1. Across 92 navigation and transfer layouts, the controllers reached the goal in 84 of 59,839 evaluation episodes. Each success rate uses that controller group’s own episode count. Terrain coverage and evaluation protocols varied across groups.*
 
 ![AT23 terrain in MuJoCo alongside the recorded trajectory of a centralized CNN policy](mujoco-at23-terrain-and-trajectory.png)
 
